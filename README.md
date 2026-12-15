@@ -35,6 +35,8 @@ npm run test:cov
 
 Both coverage commands fail if statements, branches, functions, or lines drop below 100%.
 
+![Coverage report at 100% for statements, branches, functions, and lines](github/coverage.png)
+
 ## Reset the seed
 
 `npm run db:drop` drops the `movies` table. When `DATABASE_PATH` points at a file, the script also deletes that file. An in-memory database is left untouched because it already disappears with the process.

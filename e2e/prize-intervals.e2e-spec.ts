@@ -2,17 +2,17 @@ import { existsSync, mkdtempSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import type { INestApplication } from '@nestjs/common';
-import request from 'supertest';
-import { afterEach, describe, expect, it } from 'vitest';
 import {
   DEFAULT_MOVIES_CSV_PATH,
   resolveDatabasePath,
   resolveMoviesCsvPath,
   resolvePort,
-} from '../src/config/paths.js';
-import { dropSeedDatabase, runDropSeedCli } from '../src/database/drop-seed.js';
-import { isEntrypoint, startIfEntrypoint } from '../src/main.js';
+} from '@gra/config/paths';
+import { dropSeedDatabase, runDropSeedCli } from '@gra/database/drop-seed';
+import { isEntrypoint, startIfEntrypoint } from '@gra/main';
+import type { INestApplication } from '@nestjs/common';
+import request from 'supertest';
+import { afterEach, describe, expect, it } from 'vitest';
 import { createApp } from './create-app.js';
 
 const fixture = (name: string): string => path.join('e2e', 'fixtures', name);

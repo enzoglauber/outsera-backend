@@ -1,6 +1,6 @@
+import type { MovieInsert } from '@gra/database/movie.schema';
 import { Injectable } from '@nestjs/common';
 import { parse } from 'csv-parse/sync';
-import type { MovieInsert } from '../database/movie.schema.js';
 
 const REQUIRED_COLUMNS = [
   'year',
@@ -53,9 +53,9 @@ export class CsvMovieParser {
       bom: true,
       delimiter: ';',
       trim: true,
-    }) as string[][];
+    });
 
-    return rows[0] as string[];
+    return rows[0];
   }
 
   /**

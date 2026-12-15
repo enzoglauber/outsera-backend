@@ -1,6 +1,6 @@
 import { readFile } from 'node:fs/promises';
+import { MOVIES_CSV_PATH } from '@gra/database/database.constants';
 import { Inject, Injectable, type OnModuleInit } from '@nestjs/common';
-import { MOVIES_CSV_PATH } from '../database/database.constants.js';
 import { CsvMovieParser } from './csv-movie.parser.js';
 import { MoviesRepository } from './movies.repository.js';
 

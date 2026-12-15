@@ -1,7 +1,7 @@
+import { AppModule } from '@gra/app.module';
+import { configureApp } from '@gra/main';
 import type { INestApplication } from '@nestjs/common';
 import { Test } from '@nestjs/testing';
-import { AppModule } from '../src/app.module.js';
-import { configureApp } from '../src/main.js';
 
 /**
  * Boots the Nest application in memory for one HTTP case.

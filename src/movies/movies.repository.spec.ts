@@ -1,5 +1,5 @@
+import { SqliteDatabase } from '@gra/database/sqlite-database';
 import { describe, expect, it } from 'vitest';
-import { SqliteDatabase } from '../database/sqlite-database.js';
 import { MoviesRepository } from './movies.repository.js';
 
 function openRepository(): {

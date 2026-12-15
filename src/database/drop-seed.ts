@@ -1,8 +1,8 @@
 import { existsSync, rmSync } from 'node:fs';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
+import { resolveDatabasePath } from '@gra/config/paths';
 import Database from 'better-sqlite3';
-import { resolveDatabasePath } from '../config/paths.js';
 
 /**
  * Drops the movies table and deletes a file-backed SQLite database.

@@ -1,10 +1,10 @@
 import { existsSync, mkdtempSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
+import { dropSeedDatabase } from '@gra/database/drop-seed';
 import type { INestApplication } from '@nestjs/common';
 import Database from 'better-sqlite3';
 import { afterEach, describe, expect, it } from 'vitest';
-import { dropSeedDatabase } from '../src/database/drop-seed.js';
 import { createApp } from './create-app.js';
 
 describe('db:drop', () => {

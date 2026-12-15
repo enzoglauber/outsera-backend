@@ -1,7 +1,7 @@
+import { resolveMoviesCsvPath } from '@gra/config/paths';
+import { MOVIES_CSV_PATH } from '@gra/database/database.constants';
+import { DatabaseModule } from '@gra/database/database.module';
 import { Module } from '@nestjs/common';
-import { resolveMoviesCsvPath } from '../config/paths.js';
-import { MOVIES_CSV_PATH } from '../database/database.constants.js';
-import { DatabaseModule } from '../database/database.module.js';
 import { CsvMovieParser } from './csv-movie.parser.js';
 import { MoviesController } from './movies.controller.js';
 import { MoviesRepository } from './movies.repository.js';

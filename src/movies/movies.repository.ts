@@ -1,8 +1,8 @@
+import type { MovieInsert, MovieRow } from '@gra/database/movie.schema';
+import { movies } from '@gra/database/movie.schema';
+import { SqliteDatabase } from '@gra/database/sqlite-database';
 import { Injectable } from '@nestjs/common';
 import { eq } from 'drizzle-orm';
-import type { MovieInsert, MovieRow } from '../database/movie.schema.js';
-import { movies } from '../database/movie.schema.js';
-import { SqliteDatabase } from '../database/sqlite-database.js';
 
 /** Winning row used by the prize-interval calculation. */
 export type WinningMovie = {

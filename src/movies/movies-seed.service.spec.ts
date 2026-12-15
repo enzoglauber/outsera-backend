@@ -1,8 +1,8 @@
 import { mkdtempSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
+import { SqliteDatabase } from '@gra/database/sqlite-database';
 import { describe, expect, it } from 'vitest';
-import { SqliteDatabase } from '../database/sqlite-database.js';
 import { CsvMovieParser } from './csv-movie.parser.js';
 import { MoviesRepository } from './movies.repository.js';
 import { MoviesSeedService } from './movies-seed.service.js';

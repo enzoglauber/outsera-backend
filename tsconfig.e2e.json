@@ -1,0 +1,9 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "target": "ES2021",
+    "useDefineForClassFields": false,
+    "rootDir": "."
+  },
+  "include": ["src/**/*.ts", "e2e/**/*.ts"]
+}

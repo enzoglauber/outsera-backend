@@ -1,0 +1,12 @@
+node_modules
+dist
+coverage
+generated
+*.sqlite
+*.sqlite3
+.env
+tmp
+.cursor
+.claude
+.agents
+*.tsbuildinfo

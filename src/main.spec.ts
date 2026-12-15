@@ -18,6 +18,9 @@ describe('main', () => {
     expect(isEntrypoint('other.js', 'file:///app/main.js')).toBe(false);
     const moduleUrl = 'file:///tmp/outsera-main.js';
     expect(isEntrypoint(fileURLToPath(moduleUrl), moduleUrl)).toBe(true);
+    expect(
+      isEntrypoint(fileURLToPath(moduleUrl).replace(/\.js$/, ''), moduleUrl),
+    ).toBe(true);
   });
 
   it('does not listen when this module is imported', async () => {

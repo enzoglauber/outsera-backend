@@ -68,7 +68,8 @@ export function isEntrypoint(
     return false;
   }
 
-  return pathToFileURL(path.resolve(invokedFrom)).href === moduleUrl;
+  const invokedUrl = pathToFileURL(path.resolve(invokedFrom)).href;
+  return invokedUrl === moduleUrl || `${invokedUrl}.js` === moduleUrl;
 }
 
 /**
@@ -84,7 +85,6 @@ export async function startIfEntrypoint(
   if (!isEntrypoint(invokedFrom, moduleUrl)) {
     return undefined;
   }
-
   return bootstrap();
 }
 

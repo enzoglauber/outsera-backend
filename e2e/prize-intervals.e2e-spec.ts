@@ -357,6 +357,9 @@ describe('prize intervals and movies', () => {
     expect(isEntrypoint('nope.js', 'file:///tmp/main.js')).toBe(false);
     const moduleUrl = 'file:///tmp/outsera-e2e-entry.js';
     expect(isEntrypoint(fileURLToPath(moduleUrl), moduleUrl)).toBe(true);
+    expect(
+      isEntrypoint(fileURLToPath(moduleUrl).replace(/\.js$/, ''), moduleUrl),
+    ).toBe(true);
     await expect(startIfEntrypoint('', moduleUrl)).resolves.toBeUndefined();
     process.env.PORT = '0';
     delete process.env.MOVIES_CSV_PATH;
